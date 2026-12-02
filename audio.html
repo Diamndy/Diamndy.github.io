@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
@@ -66,9 +66,29 @@
     img.src = f.gambar;
     img.alt = f.nama;
 
+    const isLast = idx === FOSIL.length - 1;
     document.getElementById('prev').href = `audio.html?id=${prevItem.id}`;
     document.getElementById('next').href = `audio.html?id=${nextItem.id}`;
-    document.getElementById('next-asset').href = `audio.html?id=${nextItem.id}`;
+    const nextAssetBtn = document.getElementById('next-asset');
+    if (isLast) {
+      nextAssetBtn.textContent = 'Penjelasan Selesai';
+      nextAssetBtn.href = '#selesai';
+      nextAssetBtn.onclick = (e) => {
+        e.preventDefault();
+        player.pause();
+        player.currentTime = 0;
+        document.querySelector('.audio-content').innerHTML = `
+          <p class="counter">${FOSIL.length} / ${FOSIL.length}</p>
+          <h1>Penjelasan Selesai</h1>
+          <div class="transcript">Terima kasih telah mendengarkan seluruh narasi di Ensiklopedia Audio HistoriLens.</div>
+          <div class="audio-actions" style="margin-top: 24px;">
+            <a class="primary" href="index.html">Kembali ke Beranda</a>
+          </div>
+        `;
+      };
+    } else {
+      nextAssetBtn.href = `audio.html?id=${nextItem.id}`;
+    }
 
     const player = document.getElementById('player');
     const toggle = document.getElementById('toggle');

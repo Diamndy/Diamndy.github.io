@@ -499,7 +499,7 @@ button {
   gap: 16px;
 }
 
-.player-controls button {
+.player-controls button, .player-controls a {
   font-family: sans-serif;
   font-size: 17px;
   font-weight: 700;

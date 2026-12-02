@@ -734,3 +734,11 @@ button {
     align-items: center;
     justify-content: center;
   }
+
+.detail-actions {
+  flex-wrap: wrap;
+}
+
+.detail-actions {
+  flex-wrap: wrap;
+}

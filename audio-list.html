@@ -1,0 +1,52 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ensiklopedia Audio â€” HistoriLens</title>
+  <link rel="stylesheet" href="css/figma.css">
+</head>
+<body>
+  <div class="app-shell">
+    <main class="collection-screen screen-enter">
+      <header class="app-header">
+        <a class="icon-button" href="index.html" aria-label="Kembali">
+          <img src="assets/61c23.svg" alt="">
+        </a>
+        <a class="brand" href="index.html" aria-label="Kembali ke beranda">
+          <img src="assets/ca67a.svg" alt="HistoriLens">
+        </a>
+      </header>
+
+      <section class="collection-intro">
+        <img src="assets/07dcc.png" alt="Ensiklopedia Audio">
+        <div class="intro-shade"></div>
+        <div class="intro-copy">
+          <h1>Ensiklopedia Audio</h1>
+          <p class="place">Narasi Suara</p>
+          <p>
+            Jelajahi dunia purba cukup lewat suara. Pilih koleksi fosil di bawah ini untuk mendengarkan
+            narasi lengkap beserta transkripnya.
+          </p>
+        </div>
+      </section>
+
+      <section class="collection-grid-section">
+        <h2>Pilih Narasi Fosil</h2>
+        <div class="collection-grid" id="list"></div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module">
+    import { FOSIL } from './js/data.js';
+    document.getElementById('list').innerHTML = FOSIL.map(f => `
+      <a class="collection-card" href="audio.html?id=${f.id}">
+        <img src="${f.gambar}" alt="${f.nama}">
+        <span></span>
+        <strong>${f.nama}</strong>
+      </a>
+    `).join('');
+  </script>
+</body>
+</html>

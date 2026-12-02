@@ -1,0 +1,66 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Fosil â€” HistoriLens</title>
+  <link rel="stylesheet" href="css/figma.css">
+</head>
+<body>
+  <div class="app-shell">
+    <main class="detail-screen screen-enter">
+      <header class="app-header">
+        <a class="icon-button" href="direktori.html" aria-label="Kembali">
+          <img src="assets/61c23.svg" alt="">
+        </a>
+        <a class="brand" href="index.html" aria-label="Kembali ke beranda">
+          <img src="assets/ca67a.svg" alt="HistoriLens">
+        </a>
+      </header>
+
+      <section class="detail-visual">
+        <img id="gambar" alt="">
+        <div class="detail-fade"></div>
+      </section>
+
+      <section class="detail-copy">
+        <h1 id="nama"></h1>
+        <p class="place" id="ilmiah"></p>
+        <dl>
+          <div><dt>Ukuran</dt><dd id="ukuran"></dd></div>
+          <div><dt>Hidup Saat</dt><dd id="era"></dd></div>
+        </dl>
+        <p class="character">
+          <strong>Karakteristik :</strong>
+          <br>
+          <span id="deskripsi"></span>
+        </p>
+      </section>
+
+      <div class="detail-actions">
+        <a class="secondary" id="ar">AR MODE</a>
+        <a class="primary" id="next-asset">Aset Selanjutnya</a>
+      </div>
+    </main>
+  </div>
+
+  <script type="module">
+    import { FOSIL, getFosil } from './js/data.js';
+    const f = getFosil();
+    if (!f) location.href = 'direktori.html';
+    const idx = FOSIL.findIndex(item => item.id === f.id);
+    const nextItem = FOSIL[(idx + 1) % FOSIL.length];
+    document.title = `${f.nama} â€” HistoriLens`;
+    document.getElementById('nama').textContent = f.nama;
+    document.getElementById('ilmiah').textContent = f.ilmiah;
+    document.getElementById('ukuran').textContent = `: ${f.ukuran}`;
+    document.getElementById('era').textContent = `: ${f.era}`;
+    document.getElementById('deskripsi').textContent = f.deskripsi;
+    const img = document.getElementById('gambar');
+    img.src = f.gambar;
+    img.alt = f.nama;
+    document.getElementById('ar').href = `ar.html?id=${f.id}`;
+    document.getElementById('next-asset').href = `detail.html?id=${nextItem.id}`;
+  </script>
+</body>
+</html>

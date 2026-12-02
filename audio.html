@@ -1,0 +1,111 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Narasi â€” HistoriLens</title>
+  <link rel="stylesheet" href="css/figma.css">
+</head>
+<body>
+  <div class="app-shell">
+    <main class="audio-screen screen-enter">
+      <header class="app-header">
+        <a class="icon-button" href="audio-list.html" aria-label="Kembali">
+          <img src="assets/61c23.svg" alt="">
+        </a>
+        <a class="brand" href="index.html" aria-label="Kembali ke beranda">
+          <img src="assets/ca67a.svg" alt="HistoriLens">
+        </a>
+      </header>
+
+      <section class="audio-cover">
+        <img id="gambar" alt="">
+      </section>
+
+      <section class="audio-content">
+        <p class="counter" id="counter">1 / 1</p>
+        <h1 id="nama"></h1>
+        <div class="transcript" id="transkrip"></div>
+
+        <audio id="player" preload="metadata"></audio>
+
+        <div class="player-controls">
+          <a id="prev" aria-label="Sebelumnya">|â—€</a>
+          <button type="button" id="toggle" aria-label="Putar">â–¶</button>
+          <a id="next" aria-label="Selanjutnya">â–¶|</a>
+        </div>
+
+        <div class="progress" id="progress">
+          <span id="progress-bar" style="width: 0%"></span>
+        </div>
+        <strong class="time" id="time">0:00 / 0:00</strong>
+
+        <div class="audio-actions">
+          <button type="button" class="secondary" id="stop">Stop</button>
+          <a class="primary" id="next-asset">Aset Selanjutnya</a>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script type="module">
+    import { FOSIL, getFosil } from './js/data.js';
+
+    const f = getFosil();
+    if (!f) location.href = 'audio-list.html';
+
+    const idx = FOSIL.findIndex(item => item.id === f.id);
+    const prevItem = FOSIL[(idx - 1 + FOSIL.length) % FOSIL.length];
+    const nextItem = FOSIL[(idx + 1) % FOSIL.length];
+
+    document.title = `${f.nama} â€” Ensiklopedia Audio`;
+    document.getElementById('counter').textContent = `${idx + 1} / ${FOSIL.length}`;
+    document.getElementById('nama').textContent = f.nama;
+    document.getElementById('transkrip').textContent = f.transkrip;
+    const img = document.getElementById('gambar');
+    img.src = f.gambar;
+    img.alt = f.nama;
+
+    document.getElementById('prev').href = `audio.html?id=${prevItem.id}`;
+    document.getElementById('next').href = `audio.html?id=${nextItem.id}`;
+    document.getElementById('next-asset').href = `audio.html?id=${nextItem.id}`;
+
+    const player = document.getElementById('player');
+    const toggle = document.getElementById('toggle');
+    const stopBtn = document.getElementById('stop');
+    const progressBar = document.getElementById('progress-bar');
+    const timeEl = document.getElementById('time');
+    player.src = f.audio;
+
+    const fmt = s => {
+      if (!isFinite(s)) return '0:00';
+      const m = Math.floor(s / 60);
+      const sec = Math.floor(s % 60).toString().padStart(2, '0');
+      return `${m}:${sec}`;
+    };
+
+    const syncUI = () => {
+      toggle.textContent = player.paused ? 'â–¶' : 'â…¡';
+      toggle.setAttribute('aria-label', player.paused ? 'Putar' : 'Jeda');
+    };
+
+    toggle.onclick = () => (player.paused ? player.play() : player.pause());
+    stopBtn.onclick = () => {
+      player.pause();
+      player.currentTime = 0;
+      location.href = 'index.html';
+    };
+
+    player.addEventListener('play', syncUI);
+    player.addEventListener('pause', syncUI);
+    player.addEventListener('loadedmetadata', () => {
+      timeEl.textContent = `0:00 / ${fmt(player.duration)}`;
+    });
+    player.addEventListener('timeupdate', () => {
+      const pct = player.duration ? (player.currentTime / player.duration) * 100 : 0;
+      progressBar.style.width = `${pct}%`;
+      timeEl.textContent = `${fmt(player.currentTime)} / ${fmt(player.duration)}`;
+    });
+  </script>
+</body>
+</html>

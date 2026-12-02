@@ -1,0 +1,148 @@
+export const FOSIL = [
+  {
+    id: 'mammoth',
+    nama: 'Mammoth Berbulu',
+    ilmiah: 'Mammuthus primigenius',
+    era: 'Pleistosen (Â± 400.000 â€“ 4.000 tahun lalu)',
+    ukuran: 'Tinggi Â± 3,4 m, panjang Â± 5 m',
+    panjang: 5,
+    deskripsi: 'Mamalia besar berbulu tebal yang hidup di zaman es. Memiliki gading melengkung panjang untuk menggali salju dan mencari makan.',
+    gambar: 'img/mammoth.png',
+    model: 'models/mammoth.glb',
+    audio: 'audio/mammoth.mp3',
+    transkrip: 'Mammoth berbulu adalah kerabat gajah modern yang hidup di zaman es...'
+  },
+  {
+    id: 'diplodocus',
+    nama: 'Diplodocus',
+    ilmiah: 'Diplodocus carnegii',
+    era: 'Jura Akhir (Â± 154 â€“ 152 juta tahun lalu)',
+    ukuran: 'Panjang Â± 26 m',
+    panjang: 26,
+    deskripsi: 'Dinosaurus herbivora berleher dan berekor sangat panjang, salah satu dinosaurus terpanjang yang pernah ditemukan.',
+    gambar: 'img/diplodocus.png',
+    model: 'models/diplodocus_carnegii_nhmw-geo-190900040003.glb',
+    audio: 'audio/diplodocus.mp3',
+    transkrip: 'Diplodocus adalah dinosaurus sauropoda dari periode Jura Akhir...'
+  },
+  {
+    id: 'allosaurus',
+    nama: 'Allosaurus',
+    ilmiah: 'Allosaurus fragilis',
+    era: 'Jura Akhir (± 155 – 145 juta tahun lalu)',
+    ukuran: 'Panjang ± 8,5 – 10 m',
+    panjang: 9,
+    deskripsi: 'Predator teropoda puncak di era Jura Akhir yang memiliki cakar tangan besar melengkung dan tengkorak ringan dengan tonjolan khas di atas matanya.',
+    gambar: 'img/allosaurus.jpg',
+    model: 'models/allosaurus_skeleton.glb',
+    audio: '',
+    transkrip: ''
+  },
+  {
+    id: 'triceratops',
+    nama: 'Triceratops',
+    ilmiah: 'Triceratops horridus',
+    era: 'Kapur Akhir (± 68 – 66 juta tahun lalu)',
+    ukuran: 'Panjang ± 8 – 9 m',
+    panjang: 8.5,
+    deskripsi: 'Dinosaurus herbivora bertubuh kekar yang terkenal dengan tiga tanduk di wajah serta jumbai tulang (frill) besar untuk melindungi lehernya.',
+    gambar: 'img/triceratops.jpg',
+    model: 'models/animated_triceratops_skeleton.glb',
+    audio: '',
+    transkrip: ''
+  },
+  {
+    id: 'diplodocus',
+    nama: 'Diplodocus',
+    ilmiah: 'Diplodocus carnegii',
+    era: 'Jura Akhir (± 154 – 152 juta tahun lalu)',
+    ukuran: 'Panjang ± 26 m',
+    panjang: 26,
+    deskripsi: 'Dinosaurus herbivora berleher dan berekor sangat panjang, salah satu dinosaurus terpanjang yang pernah ditemukan.',
+    gambar: 'img/diplodocus.png',
+    model: 'models/diplodocus_carnegii_nhmw-geo-190900040003.glb',
+    audio: '',
+    transkrip: ''
+  },
+  {
+    id: 'hoe-tusker',
+    nama: 'Hoe Tusker (Deinotherium)',
+    ilmiah: 'Deinotherium giganteum',
+    era: 'Miosen Tengah – Pleistosen Awal (± 16 – 1 juta tahun lalu)',
+    ukuran: 'Tinggi bahu ± 4 – 4,5 m | Panjang ± 5 m',
+    panjang: 5,
+    deskripsi: 'Kerabat purba gajah raksasa yang memiliki sepasang gading unik melengkung ke bawah pada rahang bawahnya, menyerupai cangkul untuk mengupas kulit pohon.',
+    gambar: 'img/hoe-tusker.jpg',
+    model: 'models/hoe_tusker_nhmw-geo-200000470000.glb',
+    audio: '',
+    transkrip: ''
+  },
+  {
+    id: 'plateosaurus',
+    nama: 'Plateosaurus',
+    ilmiah: 'Plateosaurus engelhardti',
+    era: 'Trias Akhir (± 214 – 204 juta tahun lalu)',
+    ukuran: 'Panjang ± 6 – 10 m',
+    panjang: 8,
+    deskripsi: 'Salah satu dinosaurus sauropodomorpha awal yang berjalan dengan dua kaki belakang, memiliki leher panjang, dan gigi berbentuk daun untuk memakan tumbuhan.',
+    gambar: 'img/plateosaurus.jpg',
+    model: 'models/plateosaurus_skeleton.glb',
+    audio: '',
+    transkrip: ''
+  },
+  {
+    id: 'protoceratops',
+    nama: 'Protoceratops',
+    ilmiah: 'Protoceratops andrewsi',
+    era: 'Kapur Akhir (± 75 – 71 juta tahun lalu)',
+    ukuran: 'Panjang ± 1,8 – 2 m',
+    panjang: 1.8,
+    deskripsi: 'Dinosaurus ceratopsia berukuran seukuran domba tanpa tanduk wajah yang panjang, tetapi sudah memiliki jumbai leher tulang dan paruh kuat.',
+    gambar: 'img/protoceratops.jpg',
+    model: 'models/protoceratops_andrewsi_nhmw-geo-201504040001.glb',
+    audio: '',
+    transkrip: ''
+  },
+  {
+    id: 'psittacosaurus',
+    nama: 'Psittacosaurus',
+    ilmiah: 'Psittacosaurus mongoliensis',
+    era: 'Kapur Awal (± 126 – 101 juta tahun lalu)',
+    ukuran: 'Panjang ± 1,5 – 2 m',
+    panjang: 1.8,
+    deskripsi: 'Dinosaurus herbivora bipedal berukuran kecil dengan paruh menyerupai burung beo dan struktur bulu kaku seperti duri di bagian pangkal ekornya.',
+    gambar: 'img/psittacosaurus.jpg',
+    model: 'models/psittacosaurus_mongoliensisnhmw-geo199800641.glb',
+    audio: '',
+    transkrip: ''
+  },
+  {
+    id: 'saber-toothed-cat',
+    nama: 'Saber-Toothed Cat (Smilodon)',
+    ilmiah: 'Smilodon fatalis',
+    era: 'Pleistosen (± 2,5 juta – 10.000 tahun lalu)',
+    ukuran: 'Panjang ± 2 – 2,2 m',
+    panjang: 2.1,
+    deskripsi: 'Kucing purba bertubuh kekar dari zaman es dengan sepasang gigi taring atas sepanjang hingga 18 cm yang digunakan untuk melumpuhkan mangsa besar.',
+    gambar: 'img/Smilodon.jpg',
+    model: 'models/saber-toothed_cat_nhmw-geo-191001020001.glb',
+    audio: '',
+    transkrip: ''
+  },
+  {
+    id: 'trex',
+    nama: 'Tyrannosaurus Rex',
+    ilmiah: 'Tyrannosaurus rex',
+    era: 'Kapur Akhir (± 68 – 66 juta tahun lalu)',
+    ukuran: 'Panjang ± 12 – 13 m',
+    panjang: 12.3,
+    deskripsi: 'Salah satu predator darat terbesar sepanjang masa dengan rahang raksasa, kekuatan gigitan luar biasa, serta sepasang lengan depan kecil bercakar dua.',
+    gambar: 'img/trex.png',
+    model: 'models/tyrannosaurus_rex_skeleton.glb',
+    audio: '',
+    transkrip: ''
+  }
+];
+
+export const getId = () => new URLSearchParams(location.search).get('id');
+export const getFosil = (id = getId()) => FOSIL.find(f => f.id === id);

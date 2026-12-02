@@ -52,19 +52,6 @@ export const FOSIL = [
     transkrip: ''
   },
   {
-    id: 'diplodocus',
-    nama: 'Diplodocus',
-    ilmiah: 'Diplodocus carnegii',
-    era: 'Jura Akhir (± 154 – 152 juta tahun lalu)',
-    ukuran: 'Panjang ± 26 m',
-    panjang: 26,
-    deskripsi: 'Dinosaurus herbivora berleher dan berekor sangat panjang, salah satu dinosaurus terpanjang yang pernah ditemukan.',
-    gambar: 'img/diplodocus.png',
-    model: 'models/diplodocus_carnegii_nhmw-geo-190900040003.glb',
-    audio: '',
-    transkrip: ''
-  },
-  {
     id: 'hoe-tusker',
     nama: 'Hoe Tusker (Deinotherium)',
     ilmiah: 'Deinotherium giganteum',

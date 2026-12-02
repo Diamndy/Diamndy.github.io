@@ -1,4 +1,25 @@
-﻿*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; } a { color: inherit; text-decoration: none; } img { display: block; } button { background: none; border: 0; color: inherit; }
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+}
+
+button {
+  background: none;
+  border: 0;
+  color: inherit;
+}
 
 @font-face {
   font-family: "DM Sans:Black";
@@ -6,54 +27,63 @@
   font-style: normal;
   font-weight: 900;
 }
+
 @font-face {
   font-family: "DM Sans:Bold";
   src: url("https://static.figma.com/font/DMSans_opsz_wght__1") format("woff2");
   font-style: normal;
   font-weight: 700;
 }
+
 @font-face {
   font-family: "DM Sans:Bold Italic";
   src: url("https://static.figma.com/font/DMSans-Italic_opsz_wght__1") format("woff2");
   font-style: italic;
   font-weight: 700;
 }
+
 @font-face {
   font-family: "DM Sans:ExtraBold";
   src: url("https://static.figma.com/font/DMSans_opsz_wght__1") format("woff2");
   font-style: normal;
   font-weight: 800;
 }
+
 @font-face {
   font-family: "DM Sans:Light";
   src: url("https://static.figma.com/font/DMSans_opsz_wght__1") format("woff2");
   font-style: normal;
   font-weight: 300;
 }
+
 @font-face {
   font-family: "DM Sans:Medium";
   src: url("https://static.figma.com/font/DMSans_opsz_wght__1") format("woff2");
   font-style: normal;
   font-weight: 500;
 }
+
 @font-face {
   font-family: "DM Sans:Regular";
   src: url("../fonts/DM_Sans-Regular.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
 }
+
 @font-face {
   font-family: "DM Sans:SemiBold";
   src: url("https://static.figma.com/font/DMSans_opsz_wght__1") format("woff2");
   font-style: normal;
   font-weight: 600;
 }
+
 @font-face {
   font-family: "Humanst521 BT:Roman";
   src: url("../fonts/Humanst521_BT-Roman.woff2") format("woff2");
   font-style: normal;
   font-weight: 400;
 }
+
 @font-face {
   font-family: "Noto Sans:Regular";
   src: url("https://static.figma.com/font/NotoSans-VF_3") format("woff2");
@@ -62,20 +92,20 @@
 }
 
 
-  html {
-    background: #000;
-  }
+html {
+  background: #000;
+}
 
-  body {
-    min-width: 320px;
-    min-height: 100dvh;
-    background: #000;
-    color: #fff;
-    font-family: "DM Sans:Regular", sans-serif;
-  }
+body {
+  min-width: 320px;
+  min-height: 100dvh;
+  background: #000;
+  color: #fff;
+  font-family: "DM Sans:Regular", sans-serif;
+}
 
-  button {
-    cursor: pointer;
+button {
+  cursor: pointer;
 }
 
 .app-shell {
@@ -94,8 +124,15 @@
 }
 
 @keyframes screen-in {
-  from { opacity: 0; transform: translateX(18px); }
-  to { opacity: 1; transform: translateX(0); }
+  from {
+    opacity: 0;
+    transform: translateX(18px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
 }
 
 .hero {
@@ -204,13 +241,15 @@
   text-align: left;
 }
 
-.feature-card > img, .collection-card > img {
+.feature-card>img,
+.collection-card>img {
   width: 100%;
   height: 100%;
   object-fit: cover;
 }
 
-.card-shade, .collection-card span {
+.card-shade,
+.collection-card span {
   position: absolute;
   inset: 0;
   background: linear-gradient(to bottom, transparent 45%, rgba(0, 0, 0, 0.82));
@@ -243,7 +282,7 @@
   overflow: hidden;
 }
 
-.audio-promo > img {
+.audio-promo>img {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -328,7 +367,7 @@
   min-height: 390px;
 }
 
-.collection-intro > img {
+.collection-intro>img {
   width: 100%;
   height: 274px;
   object-fit: cover;
@@ -362,7 +401,7 @@
   font-size: 12px;
 }
 
-.intro-copy > p:last-child {
+.intro-copy>p:last-child {
   margin-top: 11px;
   font-family: "DM Sans:Light", sans-serif;
   font-size: 12px;
@@ -497,7 +536,10 @@
   gap: 15px;
 }
 
-.audio-actions button, .detail-actions button {
+.audio-actions button,
+.audio-actions a,
+.detail-actions button,
+.detail-actions a {
   height: 44px;
   border-radius: 8px;
   font-family: "DM Sans:Black", sans-serif;
@@ -567,7 +609,8 @@
   display: flex;
 }
 
-.detail-copy dt, .character strong {
+.detail-copy dt,
+.character strong {
   font-family: "DM Sans:Bold", sans-serif;
   font-weight: 700;
 }
@@ -607,7 +650,7 @@
   background: #000;
 }
 
-.ar-setup > button {
+.ar-setup>button {
   width: 100%;
   height: 44px;
   border-radius: 8px;
@@ -635,7 +678,7 @@
   background: rgba(0, 0, 0, 0.35);
 }
 
-.ar-experience > p {
+.ar-experience>p {
   position: absolute;
   right: 0;
   bottom: 0;
@@ -649,7 +692,7 @@
   text-align: justify;
 }
 
-.ar-experience > p strong {
+.ar-experience>p strong {
   font-family: "DM Sans:Bold Italic", sans-serif;
   font-style: italic;
 }
@@ -672,7 +715,7 @@
     grid-template-columns: repeat(3, minmax(150px, 1fr));
   }
 
-  .collection-intro > img {
+  .collection-intro>img {
     height: 390px;
   }
 
@@ -682,5 +725,12 @@
 
   .detail-visual {
     height: 460px;
-}
+  }
 
+
+  .detail-actions a,
+  .audio-actions a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }

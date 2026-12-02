@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Narasi â€” HistoriLens</title>
+  <title>Narasi Ã¢â‚¬â€ HistoriLens</title>
   <link rel="stylesheet" href="css/figma.css">
 </head>
 <body>
@@ -30,10 +30,9 @@
         <audio id="player" preload="metadata"></audio>
 
         <div class="player-controls">
-          <a id="prev" aria-label="Sebelumnya">|â—€</a>
-          <button type="button" id="toggle" aria-label="Putar">â–¶</button>
-          <a id="next" aria-label="Selanjutnya">â–¶|</a>
-        </div>
+          <a id="prev" aria-label="Sebelumnya">|&#9664;
+          <button type="button" id="toggle" aria-label="Putar">&#9654;</button>
+          <a id="next" aria-label="Selanjutnya">&#9654;|</div>
 
         <div class="progress" id="progress">
           <span id="progress-bar" style="width: 0%"></span>
@@ -58,7 +57,7 @@
     const prevItem = FOSIL[(idx - 1 + FOSIL.length) % FOSIL.length];
     const nextItem = FOSIL[(idx + 1) % FOSIL.length];
 
-    document.title = `${f.nama} â€” Ensiklopedia Audio`;
+    document.title = `${f.nama} Ã¢â‚¬â€ Ensiklopedia Audio`;
     document.getElementById('counter').textContent = `${idx + 1} / ${FOSIL.length}`;
     document.getElementById('nama').textContent = f.nama;
     document.getElementById('transkrip').textContent = f.transkrip;
@@ -105,7 +104,7 @@
     };
 
     const syncUI = () => {
-      toggle.textContent = player.paused ? 'â–¶' : 'â…¡';
+      toggle.textContent = player.paused ? 'Ã¢â€“Â¶' : 'Ã¢â€¦Â¡';
       toggle.setAttribute('aria-label', player.paused ? 'Putar' : 'Jeda');
     };
 

@@ -10,7 +10,7 @@ export const FOSIL = [
     gambar: 'img/mammoth.png',
     model: 'models/mammoth.glb',
     audio: 'audio/mammoth.mp3',
-    transkrip: 'Mammoth berbulu adalah kerabat gajah modern yang hidup di zaman es...'
+    transkrip: 'Mammuthus primigenius, atau Mammoth berbulu, adalah mamalia raksasa ikonik yang beradaptasi secara ekstrem menghadapi ganasnya iklim Zaman Es pada era Pleistosen. Dengan tinggi bahu sekitar tiga hingga tiga setengah meter dan berat mencapai enam ton, tubuhnya terlindungi oleh dua lapisan bulu lebat, lapisan lemak bawah kulit setebal sepuluh sentimeter, serta ukuran telinga yang kecil untuk mencegah hilangnya panas tubuh. Ciri paling mencolok dari Mammoth adalah sepasang gading melengkung panjang yang dapat tumbuh hingga lebih dari empat meter. Gading ini berfungsi layaknya sekop raksasa untuk menyingkirkan lapisan salju tebal saat mencari rumput di padang tundra, sekaligus menjadi senjata pertahanan diri. Fosil Mammoth berbulu sering ditemukan dalam kondisi terawetkan secara utuh di dalam lapisan es abadi permafrost di Siberia.'
   },
   {
     id: 'allosaurus',
@@ -22,8 +22,8 @@ export const FOSIL = [
     deskripsi: 'Predator teropoda puncak di era Jura Akhir yang memiliki cakar tangan besar melengkung dan tengkorak ringan dengan tonjolan khas di atas matanya.',
     gambar: 'img/allosaurus.jpg',
     model: 'models/allosaurus_skeleton.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/allosaurus.mp3',
+    transkrip: 'Allosaurus, sang penguasa rantai makanan dari era Jura Akhir yang hidup sekitar seratus lima puluh lima hingga seratus empat puluh lima juta tahun lalu. Nama Allosaurus sendiri berarti kadal yang berbeda, merujuk pada struktur tulang belakangnya yang unik dan jauh lebih ringan dibandingkan dinosaurus predator lain pada masanya. Dengan panjang tubuh mencapai sembilan hingga sepuluh meter dan berat lebih dari dua ton, predator teropoda ini memiliki tengkorak besar yang dilengkapi dua tonjolan tanduk kecil di atas matanya. Berbeda dengan Tyrannosaurus Rex yang mengandalkan kekuatan gigitan murni, Allosaurus memiliki rahang yang dapat membuka sangat lebar seperti kapak untuk mencabik daging mangsanya, dibantu oleh sepasang lengan berotot dengan tiga cakar melengkung yang tajam. Fosil Allosaurus banyak ditemukan di Formasi Morrison, Amerika Utara, termasuk bukti bahwa mereka terkadang berburu secara berkelompok untuk menumbangkan dinosaurus sauropoda raksasa.'
   },
   {
     id: 'triceratops',
@@ -35,8 +35,8 @@ export const FOSIL = [
     deskripsi: 'Dinosaurus herbivora bertubuh kekar yang terkenal dengan tiga tanduk di wajah serta jumbai tulang (frill) besar untuk melindungi lehernya.',
     gambar: 'img/triceratops.jpg',
     model: 'models/animated_triceratops_skeleton.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/triceratops.mp3',
+    transkrip: 'Triceratops merupakan dinosaurus herbivora bertubuh kekar dari era Kapur Akhir yang hidup berdampingan langsung dengan predator ganas Tyrannosaurus Rex. Namanya berarti wajah bertanduk tiga, merujuk pada dua tanduk alis panjang di atas matanya yang dapat mencapai panjang lebih dari satu meter, serta satu tanduk pendek di bagian moncongnya. Dengan panjang tubuh sekitar sembilan meter dan berat mencapai sepuluh ton, Triceratops juga dilengkapi jumbai tulang padat yang sangat lebar di bagian belakang kepala untuk melindungi area leher yang rentan. Struktur tengkoraknya yang masif berfungsi sebagai senjata pertahanan diri utama saat berhadapan langsung dengan predator, sekaligus menjadi sarana komunikasi visual antar sesama spesiesnya.'
   },
   {
     id: 'diplodocus',
@@ -48,8 +48,8 @@ export const FOSIL = [
     deskripsi: 'Dinosaurus herbivora berleher dan berekor sangat panjang, salah satu dinosaurus terpanjang yang pernah ditemukan.',
     gambar: 'img/diplodocus.png',
     model: 'models/diplodocus_carnegii_nhmw-geo-190900040003.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/Diplodocus.mp3',
+    transkrip: 'Diplodocus merupakan salah satu dinosaurus herbivora terpanjang yang pernah berjalan di muka bumi pada era Jura Akhir, sekitar seratus lima puluh empat hingga seratus lima puluh dua juta tahun lalu. Panjang tubuhnya yang luar biasa dapat mencapai dua puluh enam meter dari ujung moncong hingga ujung ekor, ditopang oleh empat kaki kokoh menyerupai pilar bangunan. Lehernya yang sangat panjang memungkinkannya menjangkau dedaunan di pucuk pohon tinggi maupun menyapu vegetasi rendah di tanah tanpa perlu banyak berpindah tempat. Di bagian belakang, Diplodocus memiliki ekor sangat panjang dan ramping menyerupai cambuk yang berfungsi sebagai penyeimbang tubuh sekaligus senjata pertahanan diri dari serangan predator. Menariknya, gigi Diplodocus hanya tumbuh di bagian depan rahang dan berbentuk seperti pasak pensil, yang digunakan untuk menyisir dan melucuti daun dari ranting pohon sebelum langsung ditelan.'
   },
   {
     id: 'hoe-tusker',
@@ -61,8 +61,8 @@ export const FOSIL = [
     deskripsi: 'Kerabat purba gajah raksasa yang memiliki sepasang gading unik melengkung ke bawah pada rahang bawahnya, menyerupai cangkul untuk mengupas kulit pohon.',
     gambar: 'img/hoe-tusker.jpg',
     model: 'models/hoe_tusker_nhmw-geo-200000470000.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/Hoe-Tusker.mp3',
+    transkrip: 'Hoe-Tusker, atau yang secara ilmiah dikenal sebagai Deinotherium, adalah salah satu mamalia darat terbesar yang pernah hidup dari era Miosen Tengah hingga Pleistosen Awal. Berbeda dari gajah modern maupun mammoth yang gadingnya tumbuh ke atas dari rahang atas, kerabat purba gajah ini memiliki ciri khas berupa sepasang gading raksasa yang tumbuh melengkung ke bawah langsung dari rahang bawahnya, menyerupai bentuk cangkul. Dengan tinggi bahu mencapai empat hingga empat setengah meter dan berat lebih dari sepuluh ton, Deinotherium menggunakan gading unik tersebut untuk mengupas kulit kayu pohon, menarik dahan tinggi, serta menggali akar tumbuhan di tanah. Fosil hewan menakjubkan ini ditemukan tersebar luas di kawasan Afrika, Eropa, hingga Asia, dan diyakini turut menginspirasi legenda makhluk raksasa kuno pada peradaban manusia awal.'
   },
   {
     id: 'plateosaurus',
@@ -74,8 +74,8 @@ export const FOSIL = [
     deskripsi: 'Salah satu dinosaurus sauropodomorpha awal yang berjalan dengan dua kaki belakang, memiliki leher panjang, dan gigi berbentuk daun untuk memakan tumbuhan.',
     gambar: 'img/plateosaurus.jpg',
     model: 'models/plateosaurus_skeleton.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/Plateosaurus.mp3',
+    transkrip: 'Plateosaurus merupakan salah satu dinosaurus pemakan tumbuhan awal dari kelompok sauropodomorpha yang hidup pada era Trias Akhir, sekitar dua ratus empat belas hingga dua ratus empat juta tahun lalu. Sebelum munculnya raksasa berkaki empat seperti Diplodocus, Plateosaurus masih berjalan sepenuhnya menggunakan dua kaki belakangnya yang kuat dan panjang. Dengan panjang tubuh mencapai delapan meter, dinosaurus ini memiliki leher yang cukup panjang untuk menjangkau dedaunan tinggi, serta tangan dengan ibu jari bercakar besar yang berguna untuk menarik dahan pohon maupun mempertahankan diri. Rahangnya dipenuhi puluhan gigi kecil berbentuk daun dengan tepi bergerigi untuk melumatkan tumbuhan konifer dan pakis purba. Ratusan spesimen fosil Plateosaurus yang terawetkan dengan sangat baik telah ditemukan di Eropa Tengah, menjadikannya salah satu dinosaurus paling dikenal oleh para paleontolog.'
   },
   {
     id: 'protoceratops',
@@ -87,8 +87,8 @@ export const FOSIL = [
     deskripsi: 'Dinosaurus ceratopsia berukuran seukuran domba tanpa tanduk wajah yang panjang, tetapi sudah memiliki jumbai leher tulang dan paruh kuat.',
     gambar: 'img/protoceratops.jpg',
     model: 'models/protoceratops_andrewsi_nhmw-geo-201504040001.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/Protoceratops.mp3',
+    transkrip: 'Protoceratops adalah dinosaurus herbivora bertubuh mungil seukuran domba yang hidup di kawasan gurun pasir Mongolia pada era Kapur Akhir, sekitar tujuh puluh lima hingga tujuh puluh satu juta tahun lalu. Namanya berarti wajah bertanduk pertama, karena ia merupakan kerabat awal dari kelompok ceratopsia sebelum berevolusi menjadi raksasa bertanduk seperti Triceratops. Meskipun tidak memiliki tanduk panjang di wajahnya, dinosaurus sepanjang hampir dua meter ini sudah memiliki perisai tulang atau jumbai besar di bagian belakang tengkorak untuk melindungi lehernya, serta paruh melengkung yang sangat kuat untuk memotong tumbuhan gurun yang keras. Salah satu penemuan fosil paling terkenal di dunia adalah fosil Fighting Dinosaurs, yang mengabadikan momen Protoceratops sedang bertarung sengit melawan Velociraptor.'
   },
   {
     id: 'psittacosaurus',
@@ -100,8 +100,8 @@ export const FOSIL = [
     deskripsi: 'Dinosaurus herbivora bipedal berukuran kecil dengan paruh menyerupai burung beo dan struktur bulu kaku seperti duri di bagian pangkal ekornya.',
     gambar: 'img/psittacosaurus.jpg',
     model: 'models/psittacosaurus_mongoliensisnhmw-geo199800641.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/Psittacosaurus.mp3',
+    transkrip: 'Psittacosaurus adalah dinosaurus pemakan tumbuhan berukuran kecil yang hidup di wilayah Asia pada era Kapur Awal, sekitar seratus dua puluh enam hingga seratus satu juta tahun lalu. Nama Psittacosaurus secara harfiah berarti kadal berparuh burung beo, merujuk pada bentuk moncongnya yang tinggi dan melengkung tajam menyerupai paruh burung kakatua. Berjalan dengan dua kaki dan memiliki panjang tubuh sekitar satu koma delapan meter, dinosaurus ini menggunakan paruh kuatnya untuk memotong ranting serta biji-bijian keras. Salah satu temuan paleontologi paling luar biasa dari fosil Psittacosaurus di Tiongkok adalah terawetkannya pigmen warna kulit kamuflase alami serta barisan struktur bulu kaku menyerupai duri panjang yang tumbuh di sepanjang pangkal ekornya.'
   },
   {
     id: 'saber-toothed-cat',
@@ -113,8 +113,8 @@ export const FOSIL = [
     deskripsi: 'Kucing purba bertubuh kekar dari zaman es dengan sepasang gigi taring atas sepanjang hingga 18 cm yang digunakan untuk melumpuhkan mangsa besar.',
     gambar: 'img/Smilodon.jpg',
     model: 'models/saber-toothed_cat_nhmw-geo-191001020001.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/Smilodon.mp3',
+    transkrip: 'Smilodon, yang populer dijuluki sebagai kucing bertaring pedang, merupakan salah satu predator mamalia paling ikonik dari era Pleistosen di benua Amerika. Meskipun sering disebut harimau bertaring pedang, Smilodon sebenarnya bukan kerabat dekat harimau modern, melainkan bagian dari subfamili kucing purba yang telah punah. Tubuhnya jauh lebih kekar, pendek, dan berotot dibandingkan singa masa kini, dirancang khusus untuk menyergap dan menjatuhkan mangsa besar seperti bison purba atau anak mammoth. Senjata utamanya adalah sepasang gigi taring atas sepanjang hampir delapan belas sentimeter yang pipih dan bergerigi halus. Karena taringnya cukup rapuh jika membentur tulang keras, Smilodon terlebih dahulu melumpuhkan mangsanya dengan cengkeraman kaki depan yang sangat kuat sebelum memberikan gigitan fatal di bagian leher.'
   },
   {
     id: 'trex',
@@ -126,8 +126,8 @@ export const FOSIL = [
     deskripsi: 'Salah satu predator darat terbesar sepanjang masa dengan rahang raksasa, kekuatan gigitan luar biasa, serta sepasang lengan depan kecil bercakar dua.',
     gambar: 'img/trex.png',
     model: 'models/tyrannosaurus_rex_skeleton.glb',
-    audio: '',
-    transkrip: ''
+    audio: 'audio/trex.mp3',
+    transkrip: 'Tyrannosaurus Rex adalah salah satu predator darat terbesar dan paling menakutkan yang pernah hidup di muka bumi pada penghujung era Kapur Akhir, sekitar enam puluh delapan hingga enam puluh enam juta tahun lalu. Dengan panjang tubuh mencapai tiga belas meter dan berat hingga sembilan ton, raja kadal tiran ini memiliki tengkorak raksasa sepanjang satu setengah meter yang didukung otot rahang luar biasa kuat. Kekuatan gigitannya mampu menghasilkan tekanan ribuan kilogram, cukup untuk menghancurkan tulang mangsanya secara langsung. Selain indra penciuman yang sangat tajam dan penglihatan binokular ke depan, T-Rex juga memiliki sepasang lengan depan mungil namun sangat berotot dengan dua cakar tajam, yang membantu menahan mangsa dalam jarak dekat.'
   }
 ];
 

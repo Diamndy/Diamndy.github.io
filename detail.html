@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Detail Fosil â€” HistoriLens</title>
+  <title>Detail Fosil — HistoriLens</title>
   <link rel="stylesheet" href="css/figma.css">
 </head>
 <body>
@@ -50,7 +50,7 @@
     if (!f) location.href = 'direktori.html';
     const idx = FOSIL.findIndex(item => item.id === f.id);
     const nextItem = FOSIL[(idx + 1) % FOSIL.length];
-    document.title = `${f.nama} â€” HistoriLens`;
+    document.title = `${f.nama} — HistoriLens`;
     document.getElementById('nama').textContent = f.nama;
     document.getElementById('ilmiah').textContent = f.ilmiah;
     document.getElementById('ukuran').textContent = `: ${f.ukuran}`;

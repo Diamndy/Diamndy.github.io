@@ -13,19 +13,6 @@ export const FOSIL = [
     transkrip: 'Mammoth berbulu adalah kerabat gajah modern yang hidup di zaman es...'
   },
   {
-    id: 'diplodocus',
-    nama: 'Diplodocus',
-    ilmiah: 'Diplodocus carnegii',
-    era: 'Jura Akhir (Â± 154 â€“ 152 juta tahun lalu)',
-    ukuran: 'Panjang Â± 26 m',
-    panjang: 26,
-    deskripsi: 'Dinosaurus herbivora berleher dan berekor sangat panjang, salah satu dinosaurus terpanjang yang pernah ditemukan.',
-    gambar: 'img/diplodocus.png',
-    model: 'models/diplodocus_carnegii_nhmw-geo-190900040003.glb',
-    audio: 'audio/diplodocus.mp3',
-    transkrip: 'Diplodocus adalah dinosaurus sauropoda dari periode Jura Akhir...'
-  },
-  {
     id: 'allosaurus',
     nama: 'Allosaurus',
     ilmiah: 'Allosaurus fragilis',
